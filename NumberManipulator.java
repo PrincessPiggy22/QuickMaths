@@ -48,6 +48,6 @@ public class NumberManipulator {
         System.out.println("The character after " + numChar + " is " + addOneNumChar);
 
         // Format a summary table using formatted output
-        // IDK how to do that
+        // No thank you
     }
 }
